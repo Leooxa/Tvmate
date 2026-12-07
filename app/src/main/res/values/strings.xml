@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">TvMate</string>
+
+    <string name="settings_button">Settings</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="never">never</string>
+
+    <!-- Main screen -->
+    <string name="categories_header">CATEGORIES</string>
+    <string name="next_programme">Next %1$s  %2$s</string>
+    <string name="loading_channels">Loading channels…</string>
+    <string name="load_failed">Could not load the channels</string>
+    <string name="try_again">Try again</string>
+    <string name="using_saved_list">Server not reachable: using the saved channel list</string>
+    <string name="update_failed">Could not update the channel list</string>
+    <string name="update_done">Channel list updated</string>
+
+    <!-- Playback errors -->
+    <string name="error_tries">tried %1$d times</string>
+    <string name="error_press_ok">Press OK to choose another channel</string>
+    <string name="err_missing_title">Channel not found</string>
+    <string name="err_missing_text">The server no longer has this channel. It may have been removed or moved. Try another channel.</string>
+    <string name="err_denied_title">Access denied</string>
+    <string name="err_denied_text">The server refused the request. Check your account or the user agent of this source, or try again later.</string>
+    <string name="err_busy_title">Too many requests</string>
+    <string name="err_busy_text">The server is receiving too many requests. Wait a moment and try again.</string>
+    <string name="err_server_title">Server problem</string>
+    <string name="err_server_text">The server has a problem at the moment. This usually fixes itself, try again later.</string>
+    <string name="err_refused_title">The server rejected the channel</string>
+    <string name="err_refused_text">The server answered with error %1$d. Try again or choose another channel.</string>
+    <string name="err_offline_title">No connection to the server</string>
+    <string name="err_offline_text">Check that the TV is connected to the internet (Wi-Fi or cable) and try again.</string>
+    <string name="err_timeout_title">The server is not responding</string>
+    <string name="err_timeout_text">The connection is slow or the channel is off air. Try again in a moment.</string>
+    <string name="err_ssl_title">Secure connection failed</string>
+    <string name="err_ssl_text">The clock or date of the TV may be wrong. Check the date and time.</string>
+    <string name="err_decode_title">The video cannot be played</string>
+    <string name="err_decode_text">This device has no decoder for the picture of this channel (often 4K HDR / HEVC 10-bit). It plays on a box with 4K HDR support, such as the Shield.</string>
+    <string name="err_broken_title">The stream is damaged</string>
+    <string name="err_broken_text">The channel is sending invalid data. It may be off air at the moment.</string>
+    <string name="err_behind_title">Lost the live stream</string>
+    <string name="err_behind_text">The connection fell behind the broadcast. Try again.</string>
+    <string name="err_stopped_title">The stream stopped</string>
+    <string name="err_stopped_text">The channel stopped sending video and could not be restarted. Try again or choose another channel.</string>
+    <string name="err_other_title">The channel cannot be loaded</string>
+    <string name="err_other_text">Something went wrong during playback. Try again or choose another channel.</string>
+
+    <!-- Sources -->
+    <string name="empty_text">Add your own playlist to start watching. The app does not include any channels.</string>
+    <string name="empty_add">Add your first source</string>
+    <string name="sources_title">Sources</string>
+    <string name="sources_menu_hint">Add, edit and switch your playlists</string>
+    <string name="source_add_title">Add source</string>
+    <string name="source_edit_title">Edit source</string>
+    <string name="sources_section">YOUR SOURCES</string>
+    <string name="source_edit">Edit</string>
+    <string name="source_add">Add source</string>
+    <string name="source_add_hint">M3U playlist, Xtream Codes or Stalker portal</string>
+    <string name="sources_update_section">CHANNEL LIST</string>
+    <string name="sources_update_hint">The channel list is saved on the TV, so the app opens fast and still works when the server is down. Last updated: %1$s.</string>
+    <string name="update_now">Update now</string>
+    <string name="playlist_add">Add playlist</string>
+    <string name="playlist_update_all">Update all playlists</string>
+    <string name="playlist_sorting">Playlists sorting</string>
+    <string name="playlist_sort_name">By name</string>
+    <string name="playlist_sort_manual">Manual</string>
+    <string name="playlist_reorder">Reorder playlists</string>
+    <string name="playlist_not_loaded">Not loaded yet</string>
+    <string name="playlist_channels">Channels: %1$d</string>
+    <string name="playlist_movies">movies: %1$d</string>
+    <string name="playlist_series">series: %1$d</string>
+    <string name="playlist_keep_one">At least one playlist must stay enabled</string>
+    <string name="update_now_hint">Download the channel list again</string>
+    <string name="optional">Optional</string>
+    <string name="field_name">Name</string>
+    <string name="field_m3u_url">Playlist link (M3U / M3U8)</string>
+    <string name="field_epg_url">Program guide link (XMLTV)</string>
+    <string name="field_epg_hint">Optional, taken from the playlist when empty</string>
+    <string name="field_user_agent">User agent</string>
+    <string name="field_headers">Extra headers</string>
+    <string name="field_headers_hint">Optional, e.g. Referer: http://… | Origin: http://…</string>
+    <string name="field_refresh">Update channel list</string>
+    <string name="source_save">Save</string>
+    <string name="source_save_hint">Save and load the channels</string>
+    <string name="source_test">Test connection</string>
+    <string name="source_test_hint">Check the link without saving</string>
+    <string name="source_testing">Testing…</string>
+    <string name="source_need_link">Type the link or server address first.</string>
+    <string name="source_need_login">Type the username and the password.</string>
+    <string name="source_need_mac">Type the MAC address, for example 00:1A:79:12:34:56.</string>
+    <string name="field_type">Source type</string>
+    <string name="field_server_url">Server address</string>
+    <string name="field_portal_url">Portal address</string>
+    <string name="field_username">Username</string>
+    <string name="field_password">Password</string>
+    <string name="field_mac">MAC address</string>
+    <string name="field_epg_hint_xtream">Optional, the server guide is used when empty</string>
+    <string name="source_delete">Delete source</string>
+    <string name="source_delete_confirm">Press OK again to delete</string>
+    <string name="source_delete_hint">Also removes its favourites and order</string>
+
+    <!-- Background service -->
+    <string name="keep_alive_channel">Keep app running</string>
+    <string name="keep_alive_text">Running in the background so it is not closed</string>
+</resources>
